@@ -12,4 +12,4 @@
 :HL["/obolos/landing/horizon-night-back.svg","image"]
 :HL["/obolos/landing/horizon-day-front.svg","image"]
 :HL["/obolos/landing/horizon-night-front.svg","image"]
-0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"ru","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}},"staleTime":300,"buildId":"V3K-_RYlpHxCeL6ONtNj-"}
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"ru","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}},"staleTime":300,"buildId":"JVRE2-hS4N-JkJpm6rB4S"}
