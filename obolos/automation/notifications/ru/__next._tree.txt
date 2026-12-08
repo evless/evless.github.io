@@ -7,4 +7,4 @@
 :HL["/obolos/_next/static/chunks/2xfvtlo2e19sa.css","style"]
 :HL["/obolos/icons/obolos-light.png","image"]
 :HL["/obolos/icons/obolos-dark.png","image"]
-0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"automation","param":null,"prefetchHints":0,"slots":{"children":{"name":"guide","param":{"type":"d","key":"notifications","siblings":null},"prefetchHints":0,"slots":{"children":{"name":"ru","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}}}}}},"staleTime":300,"buildId":"998oe_MbQoc6V2E2JJLtX"}
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"automation","param":null,"prefetchHints":0,"slots":{"children":{"name":"guide","param":{"type":"d","key":"notifications","siblings":null},"prefetchHints":0,"slots":{"children":{"name":"ru","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}}}}}},"staleTime":300,"buildId":"IsCD0Nx97H5hareNM2J3n"}
