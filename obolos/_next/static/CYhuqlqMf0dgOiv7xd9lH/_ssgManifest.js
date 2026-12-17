@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002Fautomation\u002F[guide]","\u002Fautomation\u002F[guide]\u002Fru","\u002Fguide\u002F[topic]","\u002Fguide\u002F[topic]\u002F[lang]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()
